@@ -1,0 +1,193 @@
+{
+  "header": {
+    "logo": "Max",
+    "logoSuffix": "Automation",
+    "nav": {
+      "home": "Home",
+      "services": "Services",
+      "projects": "Projects",
+      "about": "About",
+      "contact": "Contact"
+    },
+    "cta": "Book Free Consultation"
+  },
+  "hero": {
+    "badge": "Intelligent Automation Solutions",
+    "headline": "Automate Your Business.",
+    "headlineHighlight": "Scale Your Success.",
+    "subheadline": "I build intelligent systems that save time and reduce costs using n8n, AI, and Custom Workflows. No factories, just smart software solutions for service businesses.",
+    "cta": {
+      "primary": "View My Projects",
+      "secondary": "Get Started"
+    },
+    "stats": {
+      "projects": "Projects",
+      "successRate": "Success Rate",
+      "support": "Support"
+    }
+  },
+  "services": {
+    "badge": "What I Do",
+    "title": "Services That",
+    "titleHighlight": "Transform",
+    "description": "From AI-powered chatbots to complete workflow automation, I provide end-to-end solutions that help your business run smarter.",
+    "items": {
+      "aiChatbots": {
+        "title": "AI Chatbots",
+        "description": "Smart customer support agents that never sleep. Handle inquiries, qualify leads, and provide instant responses 24/7.",
+        "features": ["Natural Language Processing", "Multi-platform Integration", "Human Handoff"]
+      },
+      "workflowAutomation": {
+        "title": "Workflow Automation",
+        "description": "Connect your apps (Facebook, Google Sheets, Telegram) seamlessly with n8n. Eliminate repetitive tasks.",
+        "features": ["n8n Integration", "API Connections", "Custom Triggers"]
+      },
+      "systemIntegration": {
+        "title": "System Integration",
+        "description": "Custom dashboards and data bridging. Unify your tools and get a complete view of your business.",
+        "features": ["Custom Dashboards", "Data Synchronization", "Real-time Analytics"]
+      },
+      "messengerBots": {
+        "title": "Messenger Bots",
+        "description": "Facebook & Instagram automation that engages customers and drives conversions automatically.",
+        "features": ["FB/IG Integration", "Auto-responses", "Lead Capture"]
+      },
+      "dataAutomation": {
+        "title": "Data Automation",
+        "description": "Automated data processing, cleaning, and transformation. Save hours of manual work.",
+        "features": ["ETL Pipelines", "Data Cleaning", "Report Generation"]
+      },
+      "customSolutions": {
+        "title": "Custom Solutions",
+        "description": "Tailored automation scripts and applications built specifically for your unique business needs.",
+        "features": ["Custom APIs", "Webhooks", "Serverless Functions"]
+      }
+    }
+  },
+  "projects": {
+    "badge": "Portfolio",
+    "title": "Featured",
+    "titleHighlight": "Projects",
+    "description": "Real-world automation solutions that have helped businesses save time, reduce costs, and improve customer satisfaction.",
+    "viewAll": "View All Projects",
+    "actions": {
+      "demo": "Watch Demo",
+      "caseStudy": "Case Study"
+    },
+    "items": {
+      "facebookBot": {
+        "title": "Facebook Messenger Hybrid Bot",
+        "description": "An intelligent customer support bot that handles queries automatically, seamlessly switches to human agents when needed, and resets context for fresh conversations. Perfect for e-commerce and service businesses.",
+        "features": ["Auto-reply to customer inquiries", "Smart human handoff", "Context reset mechanism", "Order tracking integration"]
+      },
+      "leadQualification": {
+        "title": "AI Lead Qualification System",
+        "description": "Automated lead scoring and qualification system that engages prospects via WhatsApp, collects key information, and routes hot leads to sales teams instantly.",
+        "features": ["Conversational lead capture", "Automatic lead scoring", "CRM integration", "Real-time notifications"]
+      },
+      "ecommerce": {
+        "title": "E-commerce Order Automation",
+        "description": "End-to-end order processing automation that connects Shopify, inventory systems, and shipping providers. Handles everything from order confirmation to delivery tracking.",
+        "features": ["Order auto-processing", "Inventory sync", "Shipping notifications", "Refund handling"]
+      },
+      "telegramBot": {
+        "title": "Telegram Customer Support Bot",
+        "description": "Multi-language support bot for Telegram that handles FAQs, creates support tickets, and provides instant responses in Arabic and English for the Sudan market.",
+        "features": ["Bilingual support (AR/EN)", "FAQ automation", "Ticket creation", "Admin dashboard"]
+      }
+    },
+    "stats": {
+      "users": "Users",
+      "responseTime": "Response Time",
+      "satisfaction": "Satisfaction"
+    }
+  },
+  "whyChooseUs": {
+    "badge": "Why Choose Me",
+    "title": "Why",
+    "titleHighlight": "Max Automation?",
+    "description": "I don't just build automations—I build partnerships. Here's what sets me apart from other automation service providers.",
+    "benefits": {
+      "tailored": {
+        "title": "Tailored Solutions",
+        "description": "Every automation is custom-built for your specific business needs. No cookie-cutter approaches—just solutions that fit your workflow perfectly."
+      },
+      "local": {
+        "title": "Local Expertise",
+        "description": "Deep understanding of the Sudan market and regional business practices. I speak your language and understand your challenges."
+      },
+      "costEffective": {
+        "title": "Cost-Effective",
+        "description": "Get enterprise-level automation at a fraction of the cost. Flexible pricing models that work for businesses of all sizes."
+      },
+      "fastDelivery": {
+        "title": "Fast Delivery",
+        "description": "Most projects delivered within 1-2 weeks. Quick iterations and regular updates keep you in the loop throughout development."
+      },
+      "reliable": {
+        "title": "Reliable & Secure",
+        "description": "Your data security is paramount. All automations follow best practices for data protection and privacy compliance."
+      },
+      "support": {
+        "title": "Ongoing Support",
+        "description": "Not just build and forget. I provide continuous support, monitoring, and optimization to ensure your automations run smoothly."
+      }
+    },
+    "stats": {
+      "projects": "Projects Delivered",
+      "clients": "Happy Clients",
+      "experience": "Years Experience",
+      "satisfaction": "Client Satisfaction"
+    }
+  },
+  "contact": {
+    "badge": "Get In Touch",
+    "title": "Let's",
+    "titleHighlight": "Talk",
+    "description": "Ready to automate your business? Fill out the form below or reach out directly. I'll get back to you within 24 hours.",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "John Doe",
+      "email": "Email Address",
+      "emailPlaceholder": "john@example.com",
+      "businessType": "Business Type",
+      "businessTypes": ["E-commerce", "Service Business", "Healthcare", "Education", "Real Estate", "Restaurant/Food", "Other"],
+      "problem": "Tell Me About Your Challenge",
+      "problemPlaceholder": "What repetitive tasks are eating up your time? What would you like to automate?",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": {
+        "title": "Message Sent!",
+        "message": "Thank you for reaching out. I'll get back to you soon."
+      }
+    },
+    "directContact": "Direct Contact",
+    "location": {
+      "title": "Location",
+      "value": "Khartoum, Sudan",
+      "description": "Serving clients locally and remotely worldwide"
+    },
+    "availability": {
+      "status": "Available for new projects",
+      "responseTime": "Typical response time: Under 2 hours"
+    }
+  },
+  "footer": {
+    "description": "Building intelligent automation solutions that help businesses save time, reduce costs, and scale efficiently.",
+    "services": "Services",
+    "company": "Company",
+    "newsletter": {
+      "title": "Stay Updated",
+      "description": "Get the latest automation tips and project updates.",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "copyright": "All rights reserved.",
+    "builtWith": "Built with",
+    "in": "in Sudan"
+  },
+  "language": {
+    "en": "English",
+    "ar": "العربية"
+  }
+}
